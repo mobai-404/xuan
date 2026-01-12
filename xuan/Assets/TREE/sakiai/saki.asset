@@ -1,0 +1,970 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9195498658176183344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 90be9704583983f439a614915c2729b5
+  position: {x: -160.52013, y: 718.40015}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 4.85
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 3
+--- !u!114 &-8626025712418582543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 06e722fedffd645448e1e266977d46d2
+  position: {x: -199.20001, y: 447.2}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 1
+  dis1: 4.03
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 1.5
+--- !u!114 &-8399706579958284782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a5134d9de14153468b48928d3e7359a, type: 3}
+  m_Name: Wait
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 4f16566d0985f634e9bfa7df3c38374d
+  position: {x: 279.20007, y: 718.3999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  duration: 1
+--- !u!114 &-8314844869570570832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 163c147d123e4a945b688eddc64e3ea5, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 94e670f4c59cbad479342f95f43ef043
+  position: {x: 0, y: 0}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: 1287932857235884420}
+--- !u!114 &-7604692917539322090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: d8835eb652330104fbf6666585497032
+  position: {x: 477.6001, y: 1070.4}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -7342494361567853600}
+  - {fileID: -7537904999501292347}
+--- !u!114 &-7537904999501292347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8cd5533337c8d469507ad76075d0f9, type: 3}
+  m_Name: RandomFailure
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 9fda6a2e6fe6991498b34588f98d94a2
+  position: {x: 1305.8, y: 1227.2002}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  chanceOfFailure: 0.7
+--- !u!114 &-7342494361567853600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee64948bda9e2fe4fb5ad88265395141, type: 3}
+  m_Name: RandomSelector
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 48d9c5e0fa452b948b70996380dc9703
+  position: {x: 662.30804, y: 1115.1321}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 6982854953867000055}
+  - {fileID: -6640528125668805091}
+  - {fileID: 1520438150183205481}
+  - {fileID: 5939923755677874134}
+--- !u!114 &-6640528125668805091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0c0eab7fa747fa14380b64f0aec5f567
+  position: {x: 703.20013, y: 1227.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -6198783644168625111}
+--- !u!114 &-6198783644168625111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 55d1b912eaa7abf49ad467a42d7e11fb
+  position: {x: 703.2, y: 1333.4506}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0001000000
+  tanfancheck: {fileID: 0}
+--- !u!114 &-6178079580185217610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0700aa584fa89e04bb0bd6f3e15a25a3
+  position: {x: -563.9999, y: 717.6}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 1
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+--- !u!114 &-6113219967682169510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 684c99f1d3faf6b408f3c0b3e8bf2d97
+  position: {x: 811.99994, y: 828.0002}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -542135666583402600}
+  - {fileID: 4490432083499046171}
+--- !u!114 &-5732058967434381137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 25612e6f3e14a7446ad57e64b00ac513
+  position: {x: 532, y: 1315.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0000010000
+  tanfancheck: {fileID: 0}
+--- !u!114 &-5599583715263112247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0c7fb257e7fd51242a6f31a7995b1118
+  position: {x: 244.80017, y: 851.9999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 1
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+--- !u!114 &-4789754648894351833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee64948bda9e2fe4fb5ad88265395141, type: 3}
+  m_Name: RandomSelector
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 82a63d64ba958c44ca679463c2b5badc
+  position: {x: -21.600098, y: 467.19992}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 2513093630202426711}
+  - {fileID: 7187743802609827610}
+--- !u!114 &-3805922552158799686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 6747d38fef3bd2e488cb0236eff23af6
+  position: {x: 18.400146, y: 718.3999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 1
+  nomalwalk: 0
+  jumpback: 0
+--- !u!114 &-3185085034799974346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 4821ce2ae93b8774eb3701c2dbe32e64
+  position: {x: 27.199982, y: 359.19998}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -4789754648894351833}
+--- !u!114 &-3037333616143508067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: bfac24eb8d9e9754ebf629edcf30e0eb
+  position: {x: 828.18475, y: 1047.6}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children: []
+--- !u!114 &-2661447180000490900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 7afa8d303bf569f40a4039642563fa8f
+  position: {x: 509.5999, y: 717.60004}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -5599583715263112247}
+  - {fileID: 9215695383176061681}
+  - {fileID: -545722162677978468}
+  - {fileID: 4503905551260308217}
+  - {fileID: -6113219967682169510}
+--- !u!114 &-2075625655363419624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 20f85c50b39cf7d4ab0216a738e7df32
+  position: {x: 1068.594, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0000000100
+  tanfancheck: {fileID: 0}
+--- !u!114 &-1800286876822515268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 9dacb967203370348b03d1c771856ab5
+  position: {x: 319.20007, y: 718.3999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+--- !u!114 &-545722162677978468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 8226aebcd9a7f6443a289b8bb150c587
+  position: {x: 434.4, y: 852}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0100000000
+  tanfancheck: {fileID: 0}
+--- !u!114 &-542135666583402600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 5fbd3a48bba4bcf44999a67c6f0183fd
+  position: {x: 715.19995, y: 940.0002}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 1
+--- !u!114 &-100855129278637680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0896ab45629fa9548a2fae4e36ea0864
+  position: {x: -413.5999, y: 717.60004}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 2
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d285eb63c2cdd74180de7cfceaa96ad, type: 3}
+  m_Name: saki
+  m_EditorClassIdentifier: 
+  rootNode: {fileID: -8314844869570570832}
+  treeState: 0
+  nodes:
+  - {fileID: -8314844869570570832}
+  - {fileID: 1287932857235884420}
+  - {fileID: -8626025712418582543}
+  - {fileID: -4789754648894351833}
+  - {fileID: 3032421385511620251}
+  - {fileID: -9195498658176183344}
+  - {fileID: -100855129278637680}
+  - {fileID: -6178079580185217610}
+  - {fileID: 2513093630202426711}
+  - {fileID: 7187743802609827610}
+  - {fileID: -3805922552158799686}
+  - {fileID: 7851625458229901609}
+  - {fileID: 8130350880934211277}
+  - {fileID: -8399706579958284782}
+  - {fileID: -1800286876822515268}
+  - {fileID: -545722162677978468}
+  - {fileID: 9215695383176061681}
+  - {fileID: -5599583715263112247}
+  - {fileID: -3185085034799974346}
+  - {fileID: 6895604639864178634}
+  - {fileID: -2661447180000490900}
+  - {fileID: -6113219967682169510}
+  - {fileID: -542135666583402600}
+  - {fileID: -6640528125668805091}
+  - {fileID: -6198783644168625111}
+  - {fileID: 6982854953867000055}
+  - {fileID: -5732058967434381137}
+  - {fileID: 4490432083499046171}
+  - {fileID: -7537904999501292347}
+  - {fileID: -7342494361567853600}
+  - {fileID: -3037333616143508067}
+  - {fileID: 4503905551260308217}
+  - {fileID: -7604692917539322090}
+  - {fileID: 3539211863233514371}
+  - {fileID: -2075625655363419624}
+  - {fileID: 1520438150183205481}
+  - {fileID: 5939923755677874134}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+--- !u!114 &1287932857235884420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb5496e8cd973748a10b3e3ef436ebd, type: 3}
+  m_Name: Repeat
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 3f568564c7302e34781afe4b2bd815d1
+  position: {x: -0.000030517578, y: 114.400024}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: 6895604639864178634}
+  restartOnSuccess: 1
+  restartOnFailure: 0
+--- !u!114 &1520438150183205481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0686f26317f26f244a64d3ec42017aa1
+  position: {x: 888, y: 1244.0001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 3539211863233514371}
+--- !u!114 &2513093630202426711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: df58b317dd25a5345bac4fde0f177861
+  position: {x: -188.79993, y: 536.7999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -6178079580185217610}
+  - {fileID: -100855129278637680}
+  - {fileID: 3032421385511620251}
+  - {fileID: -9195498658176183344}
+--- !u!114 &3032421385511620251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4da6a207563da14b87a8be8ed20b2a8, type: 3}
+  m_Name: aidumppi
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 96a71627aff42924e96c6622d59e89da
+  position: {x: -263.19992, y: 718.4}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  tanfancheck: {fileID: 0}
+--- !u!114 &3539211863233514371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: e8eede06a82642748868762322c62d27
+  position: {x: 888.2062, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0000010000
+  tanfancheck: {fileID: 0}
+--- !u!114 &4490432083499046171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 4234eb02a575b724894a9eba00b0182b
+  position: {x: 829.6, y: 940.0002}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 2.65
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 8.02
+--- !u!114 &4503905551260308217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb5496e8cd973748a10b3e3ef436ebd, type: 3}
+  m_Name: Repeat
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: abe0f827cced35b409c7fcbcdca0fdc0
+  position: {x: 584.8, y: 959.2}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: -7604692917539322090}
+  restartOnSuccess: 0
+  restartOnFailure: 1
+--- !u!114 &5939923755677874134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: a6e36c8f5ab529c4597c2dc714bb7e02
+  position: {x: 1068.8, y: 1227.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -2075625655363419624}
+--- !u!114 &6895604639864178634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 85b49843ad3caa14d9eb4d7501f2efed
+  position: {x: -104.79999, y: 271.19998}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -8626025712418582543}
+  - {fileID: -3185085034799974346}
+--- !u!114 &6982854953867000055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 573b0860af8483744be66ffe159f9a14
+  position: {x: 552.79987, y: 1203.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -5732058967434381137}
+--- !u!114 &7187743802609827610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 1b30c38954a692e408c7f86eff025aa2
+  position: {x: 128.80017, y: 580.7999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -3805922552158799686}
+  - {fileID: 7851625458229901609}
+  - {fileID: 8130350880934211277}
+  - {fileID: -8399706579958284782}
+  - {fileID: -1800286876822515268}
+  - {fileID: -2661447180000490900}
+--- !u!114 &7851625458229901609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0a055ff4bd9e6642b3f0dff32a86e1d, type: 3}
+  m_Name: RandomPosition
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: cdb10ed262f77e64a91e549ea27d6f70
+  position: {x: 102.39997, y: 718.40015}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  min: {x: -2, y: -2}
+  max: {x: 2, y: 2}
+--- !u!114 &8130350880934211277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4489e3e257543504c8fc9f891246af6c, type: 3}
+  m_Name: MoveToPosition
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 18307eda0360ead4d8643eb713864099
+  position: {x: 231.20007, y: 717.6}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  speed: 1.69
+  stoppingDistance: 0.1
+  updateRotation: 1
+  acceleration: 40
+  tolerance: 1
+--- !u!114 &9215695383176061681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: a7a58973f61d8ce41b7d907de7825e87
+  position: {x: 381.59998, y: 851.9999}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 5.91
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.25
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 2
