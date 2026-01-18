@@ -10,11 +10,12 @@ public class aianim: ActionNode
     public bool walk;
     public bool nomalwalk;
     public bool jumpback;
+    public bool dianbu;
     protected override void OnStart() {
         animator = GameObject.Find("saki22").GetComponent<Animator>();
         if (run==true)
         {
-            animator.SetBool("walk", false);
+           
             animator.SetBool("run", true);
            
         }
@@ -31,7 +32,7 @@ public class aianim: ActionNode
         }
         else
         {
-            animator.SetBool("run", false);
+            animator.SetBool("jumpback", false);
 
         }
         if (walk == true)
@@ -45,10 +46,20 @@ public class aianim: ActionNode
             animator.SetBool("walk", false);
 
         }
-     
+        if (dianbu == true)
+        {
+
+            animator.SetBool("dianbu", true);
+
+        }
+        else
+        {
+            animator.SetBool("dianbu", false);
+
+        }
         if (nomalwalk == true)
         {
-            animator.SetBool("walk", false);
+            
             animator.SetBool("nomalwalk", true);
 
         }

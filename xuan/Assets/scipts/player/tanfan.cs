@@ -15,6 +15,7 @@ public class tanfan : MonoBehaviour
     public Rig nowrig;
       public move move;
     public tanfancheck tanfancheck;
+    public Animator animator;
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -54,6 +55,7 @@ public class tanfan : MonoBehaviour
         }
         if (Input.GetMouseButton(1))
         {
+            animator.SetLayerWeight(2, 1);
             move.moveSpeed = 0.5f;
             if (Input.GetKey(KeyCode.W))
             {
@@ -113,6 +115,7 @@ public class tanfan : MonoBehaviour
         }
         if (Input.GetMouseButtonUp(1))
         {
+            animator.SetLayerWeight(2, 0);
             rigoff(null);
             targetValue = Mathf.Lerp(targetValue, 0f, 0.3f * Time.deltaTime);
             move.moveSpeed = 3f;

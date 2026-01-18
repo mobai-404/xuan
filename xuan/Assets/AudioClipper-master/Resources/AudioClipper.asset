@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf0a5614b4253cf4cafea82175ebc000, type: 3}
+  m_Name: AudioClipper
+  m_EditorClassIdentifier: 
+  ClipConfigs:
+  - ClipSource: {fileID: 0}
+    ClipLengthMs: 18400
+    StartTimeMs: 4655
+    EndTimeMs: 5109.427
+    PreviewPositionMs: 4655
+    PlayStartTime: 269.1136
+    isPlaying: 0
+  - ClipSource: {fileID: 8300000, guid: 9da508e77bfdf734e9c42a2888f62428, type: 3}
+    ClipLengthMs: 21269.479
+    StartTimeMs: 4030.7305
+    EndTimeMs: 4696.6187
+    PreviewPositionMs: 4030.7305
+    PlayStartTime: 446.75262
+    isPlaying: 0

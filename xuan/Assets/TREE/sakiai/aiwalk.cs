@@ -58,14 +58,14 @@ public class aiwalk : ActionNode
         float distanceToTarget = Vector3.Distance(transform.position, target);
         if (distanceToTarget <= 0.3f)
         {
-            animator.SetBool("walk", false); // 到达后停止走路
+             // 到达后停止走路
             return State.Success;
         }
         else
         {
             if (walk)
             {
-                animator.SetBool("walk", true); // 未到达则走路
+                // 未到达则走路
             }
             return State.Running; // 未到达，持续运行
         }

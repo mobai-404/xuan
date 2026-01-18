@@ -11,11 +11,13 @@ public class PlayerHealth : MonoBehaviour
     public jiantex jiantex;
     public  GameObject txdian;
     public bool tanfan;
+    private AudioSource _audioSource;
+    public AudioClip[] audioClips;
     void Start()
     {
-        
-       
-      
+
+        _audioSource = GetComponent<AudioSource>();
+
         healthSlider.value = currentHealth;
         anim = GetComponent<Animator>();
         move = GetComponent<move>();
@@ -36,6 +38,10 @@ public class PlayerHealth : MonoBehaviour
             {
                 if (tanfan)
                 {
+                    int randomIndex = Random.Range(0, audioClips.Length);
+                   
+                 _audioSource.PlayOneShot(audioClips[randomIndex], 1);
+                    Time.timeScale = 0.2f;
                     anim.SetTrigger("afterblock");
                     texiao.SpawnEffect(0, txdian.transform.position);
                     Invoke("ResetHitAnim", 0.5f);
@@ -73,7 +79,7 @@ public class PlayerHealth : MonoBehaviour
     }
     private void ResetHitAnim()
     {
-       
+     
         move.enabled = true;
     }
 
@@ -82,5 +88,10 @@ public class PlayerHealth : MonoBehaviour
     {
         var state = anim.GetCurrentAnimatorStateInfo(1);
         anim.SetLayerWeight(1, state.IsName("NOMAL") ? 0 : 1);
+        if (Time.timeScale < 1f)
+        {
+            Time.timeScale += 1f*Time.deltaTime;
+
+        }
     }
 }

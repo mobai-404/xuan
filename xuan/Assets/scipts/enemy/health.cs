@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections; // 引入协程命名空间
-
+using UnityEngine.UI;
 public class health : MonoBehaviour
 {
     public int currentHealth = 100;  // 当前血量
@@ -8,11 +8,16 @@ public class health : MonoBehaviour
     private float deathTimer = 0f;   // 死亡倒计时器
     public Animator a1;
     public find find;
- public suo suo;
+    public Slider healthSlider;
+    public suo suo;
+    private void Start()
+    {
+        healthSlider.value = currentHealth;
+    }
     void Update()
     {
-       
- if (a1.GetCurrentAnimatorStateInfo(2).IsName("idle"))
+        healthSlider.value = currentHealth;
+        if (a1.GetCurrentAnimatorStateInfo(2).IsName("idle"))
         {
            a1.SetLayerWeight(2, 0);
             if (find != null)

@@ -15,7 +15,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 90be9704583983f439a614915c2729b5
-  position: {x: -160.52013, y: 718.40015}
+  position: {x: -216.96552, y: 718.4}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -148,12 +148,12 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 9fda6a2e6fe6991498b34588f98d94a2
-  position: {x: 1305.8, y: 1227.2002}
+  position: {x: 1583.4309, y: 1283.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
   drawGizmos: 0
-  chanceOfFailure: 0.7
+  chanceOfFailure: 0.06
 --- !u!114 &-7342494361567853600
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -179,6 +179,7 @@ MonoBehaviour:
   - {fileID: -6640528125668805091}
   - {fileID: 1520438150183205481}
   - {fileID: 5939923755677874134}
+  - {fileID: 5772987609078736785}
 --- !u!114 &-6640528125668805091
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -200,6 +201,8 @@ MonoBehaviour:
   description: 
   drawGizmos: 0
   children:
+  - {fileID: 5064188510327682754}
+  - {fileID: 1976062485659923615}
   - {fileID: -6198783644168625111}
 --- !u!114 &-6198783644168625111
 MonoBehaviour:
@@ -216,7 +219,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 55d1b912eaa7abf49ad467a42d7e11fb
-  position: {x: 703.2, y: 1333.4506}
+  position: {x: 552.8, y: 1347.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -249,6 +252,7 @@ MonoBehaviour:
   walk: 0
   nomalwalk: 0
   jumpback: 0
+  dianbu: 0
 --- !u!114 &-6113219967682169510
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -287,7 +291,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 25612e6f3e14a7446ad57e64b00ac513
-  position: {x: 532, y: 1315.2001}
+  position: {x: 377.99994, y: 1347.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -320,6 +324,41 @@ MonoBehaviour:
   walk: 0
   nomalwalk: 0
   jumpback: 0
+  dianbu: 0
+--- !u!114 &-5044013675210988615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: ce5f74dc6bc2afb47912615c675c6115
+  position: {x: 303.20004, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 5
 --- !u!114 &-4789754648894351833
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -343,6 +382,40 @@ MonoBehaviour:
   children:
   - {fileID: 2513093630202426711}
   - {fileID: 7187743802609827610}
+--- !u!114 &-4308342088941133189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: cf5519fd4c497874699a77bbbb45d406
+  position: {x: 748, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 1
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 5
 --- !u!114 &-3805922552158799686
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -368,6 +441,41 @@ MonoBehaviour:
   walk: 1
   nomalwalk: 0
   jumpback: 0
+  dianbu: 0
+--- !u!114 &-3593500559414701973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: be08d60fd17aac44babe8241e60866a5
+  position: {x: 1305.6, y: 1364}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 5
 --- !u!114 &-3185085034799974346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -390,27 +498,6 @@ MonoBehaviour:
   drawGizmos: 0
   children:
   - {fileID: -4789754648894351833}
---- !u!114 &-3037333616143508067
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
-  m_Name: Sequencer
-  m_EditorClassIdentifier: 
-  state: 0
-  started: 0
-  guid: bfac24eb8d9e9754ebf629edcf30e0eb
-  position: {x: 828.18475, y: 1047.6}
-  blackboard:
-    moveToPosition: {x: 0, y: 0, z: 0}
-  description: 
-  drawGizmos: 0
-  children: []
 --- !u!114 &-2661447180000490900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -452,7 +539,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 20f85c50b39cf7d4ab0216a738e7df32
-  position: {x: 1068.594, y: 1347.2001}
+  position: {x: 1080.8, y: 1368}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -485,6 +572,67 @@ MonoBehaviour:
   walk: 0
   nomalwalk: 0
   jumpback: 0
+  dianbu: 0
+--- !u!114 &-1721665487652264451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 4f9670deadfb812469ae94ca46123f21
+  position: {x: 1005.6, y: 1368}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+  dianbu: 1
+--- !u!114 &-1525690279102687058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 4b9ba2d5ee0437740bc00feb4f80f81a
+  position: {x: 1052, y: 1368}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 5
 --- !u!114 &-545722162677978468
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -500,7 +648,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 8226aebcd9a7f6443a289b8bb150c587
-  position: {x: 434.4, y: 852}
+  position: {x: 477.6, y: 852}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -523,7 +671,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 5fbd3a48bba4bcf44999a67c6f0183fd
-  position: {x: 715.19995, y: 940.0002}
+  position: {x: 812.7998, y: 959.1998}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -533,6 +681,30 @@ MonoBehaviour:
   walk: 0
   nomalwalk: 0
   jumpback: 1
+  dianbu: 0
+--- !u!114 &-137563316097147610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ea57705ad2709145881b5e0b553dfea, type: 3}
+  m_Name: aiattack
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 512205690009c4c4ea55a9288ab42068
+  position: {x: 1336, y: 1364}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  attack: 0000000001
+  tanfancheck: {fileID: 0}
 --- !u!114 &-100855129278637680
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -612,15 +784,52 @@ MonoBehaviour:
   - {fileID: 4490432083499046171}
   - {fileID: -7537904999501292347}
   - {fileID: -7342494361567853600}
-  - {fileID: -3037333616143508067}
   - {fileID: 4503905551260308217}
   - {fileID: -7604692917539322090}
   - {fileID: 3539211863233514371}
   - {fileID: -2075625655363419624}
   - {fileID: 1520438150183205481}
   - {fileID: 5939923755677874134}
+  - {fileID: -137563316097147610}
+  - {fileID: 5772987609078736785}
+  - {fileID: -5044013675210988615}
+  - {fileID: 1976062485659923615}
+  - {fileID: -4308342088941133189}
+  - {fileID: -1525690279102687058}
+  - {fileID: -3593500559414701973}
+  - {fileID: 5333575131886907734}
+  - {fileID: 5064188510327682754}
+  - {fileID: 92225620590368639}
+  - {fileID: -1721665487652264451}
+  - {fileID: 4446617526540129539}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
+--- !u!114 &92225620590368639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 2b2b83843c287144a91bd9340efd94c4
+  position: {x: 718.39996, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+  dianbu: 1
 --- !u!114 &1287932857235884420
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -665,7 +874,43 @@ MonoBehaviour:
   description: 
   drawGizmos: 0
   children:
+  - {fileID: 92225620590368639}
+  - {fileID: -4308342088941133189}
   - {fileID: 3539211863233514371}
+--- !u!114 &1976062485659923615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f30f88d1cd5a89c4c8ac8d78dc84731c, type: 3}
+  m_Name: aiwalk
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: b0d6ddb0012e137489b5b06953666f42
+  position: {x: 540, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  detectRange: 10
+  transform: {fileID: 0}
+  player: {fileID: 0}
+  walk: 0
+  dis1: 0.3
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  lookatp: {fileID: 0}
+  arriveThreshold: 0.1
+  startpo: {x: 0, y: 0, z: 0}
+  navspeed: 5
 --- !u!114 &2513093630202426711
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -706,7 +951,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 96a71627aff42924e96c6622d59e89da
-  position: {x: -263.19992, y: 718.4}
+  position: {x: -338.39996, y: 718.4}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -728,7 +973,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: e8eede06a82642748868762322c62d27
-  position: {x: 888.2062, y: 1347.2001}
+  position: {x: 812, y: 1347.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -736,6 +981,32 @@ MonoBehaviour:
   animator: {fileID: 0}
   attack: 0000010000
   tanfancheck: {fileID: 0}
+--- !u!114 &4446617526540129539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: f04959d57ca0fca4da190f158813f4a3
+  position: {x: 1278, y: 1364.0002}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+  dianbu: 1
 --- !u!114 &4490432083499046171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -751,7 +1022,7 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 4234eb02a575b724894a9eba00b0182b
-  position: {x: 829.6, y: 940.0002}
+  position: {x: 1068.8, y: 959.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
@@ -763,13 +1034,13 @@ MonoBehaviour:
   transform: {fileID: 0}
   player: {fileID: 0}
   walk: 0
-  dis1: 2.65
+  dis1: 1.5
   navAgent: {fileID: 0}
   animator: {fileID: 0}
   lookatp: {fileID: 0}
   arriveThreshold: 0.1
   startpo: {x: 0, y: 0, z: 0}
-  navspeed: 8.02
+  navspeed: 6.43
 --- !u!114 &4503905551260308217
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -793,6 +1064,82 @@ MonoBehaviour:
   child: {fileID: -7604692917539322090}
   restartOnSuccess: 0
   restartOnFailure: 1
+--- !u!114 &5064188510327682754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 35274907358d5e44f82303dd526489e6
+  position: {x: 528, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+  dianbu: 1
+--- !u!114 &5333575131886907734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b954117259888438e974f5ef8efc0b, type: 3}
+  m_Name: aianim
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 53c3ecd5d16c7a14aa529b644792c3b4
+  position: {x: 252.80002, y: 1347.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  animator: {fileID: 0}
+  run: 0
+  walk: 0
+  nomalwalk: 0
+  jumpback: 0
+  dianbu: 1
+--- !u!114 &5772987609078736785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: f64d4f730d9d6264391edf414aae5fc7
+  position: {x: 1230.4, y: 1259.2001}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 4446617526540129539}
+  - {fileID: -3593500559414701973}
+  - {fileID: -137563316097147610}
 --- !u!114 &5939923755677874134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -808,12 +1155,14 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: a6e36c8f5ab529c4597c2dc714bb7e02
-  position: {x: 1068.8, y: 1227.2001}
+  position: {x: 1068.8, y: 1259.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
   drawGizmos: 0
   children:
+  - {fileID: -1721665487652264451}
+  - {fileID: -1525690279102687058}
   - {fileID: -2075625655363419624}
 --- !u!114 &6895604639864178634
 MonoBehaviour:
@@ -853,12 +1202,14 @@ MonoBehaviour:
   state: 0
   started: 0
   guid: 573b0860af8483744be66ffe159f9a14
-  position: {x: 552.79987, y: 1203.2001}
+  position: {x: 527.99994, y: 1215.2001}
   blackboard:
     moveToPosition: {x: 0, y: 0, z: 0}
   description: 
   drawGizmos: 0
   children:
+  - {fileID: 5333575131886907734}
+  - {fileID: -5044013675210988615}
   - {fileID: -5732058967434381137}
 --- !u!114 &7187743802609827610
 MonoBehaviour:

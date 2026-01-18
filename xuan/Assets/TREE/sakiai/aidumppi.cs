@@ -18,7 +18,7 @@ public class aidumppi : ActionNode
        enemydump enemydump = GameObject.Find("saki22").GetComponent<enemydump>();
         enemydump.dump = true;
         animator.SetBool("walk", false);
-        animator.SetTrigger("dumppi");
+        animator.Play("dumppi", 1, 0f);
         tanfancheck.nowattack = "up";
         // 记录当前时间，作为计时起点
 
