@@ -71,7 +71,7 @@ ModelImporter:
         floatParameter: 0
         intParameter: 0
         messageOptions: 0
-      - time: 0.5928465
+      - time: 0.7498905
         functionName: weapons
         data: 
         objectReferenceParameter: {instanceID: 0}

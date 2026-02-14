@@ -68,6 +68,17 @@ public class aianim: ActionNode
             animator.SetBool("nomalwalk", false);
 
         }
+        if (nomalwalk == true)
+        {
+
+            animator.SetBool("nomalwalk", true);
+
+        }
+        else
+        {
+            animator.SetBool("nomalwalk", false);
+
+        }
     }
 
     protected override void OnStop() {

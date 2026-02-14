@@ -27,9 +27,10 @@ namespace Grass.Script
             {
                 _poss.Add(new Vector4(col.Position.x,col.Position.y, col.Position.z, col.radius));
             }
-            if (_poss != null)
+            if (material != null)
             {
                 material.SetVectorArray("_Players",_poss.ToArray());
+                print("555");
             }
             else
             {

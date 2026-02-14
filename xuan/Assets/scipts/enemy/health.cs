@@ -3,7 +3,7 @@ using System.Collections; // 引入协程命名空间
 using UnityEngine.UI;
 public class health : MonoBehaviour
 {
-    public int currentHealth = 100;  // 当前血量
+    public float currentHealth = 100;  // 当前血量
     public bool die = false;         // 死亡动画触发标志
     private float deathTimer = 0f;   // 死亡倒计时器
     public Animator a1;

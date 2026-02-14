@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using System.Collections;
 public class SwordAttack : MonoBehaviour
 {
     [Tooltip("每次攻击造成的伤害值")]
@@ -10,6 +10,7 @@ public class SwordAttack : MonoBehaviour
 
     private float cooldownTimer = 0f;
     private bool isAttacking = false;
+    bool time = false;
 
     void Update()
     {
@@ -17,6 +18,19 @@ public class SwordAttack : MonoBehaviour
         if (cooldownTimer > 0)
         {
             cooldownTimer -= Time.deltaTime;
+        }
+        if (time)
+        {
+            if (Time.timeScale < 1f)
+            {
+                Time.timeScale += 5f * Time.deltaTime;
+
+            }
+        }
+
+        if (Time.timeScale >= 1f)
+        {
+            time = false;
         }
     }
 
@@ -40,25 +54,24 @@ public class SwordAttack : MonoBehaviour
         health enemyHealth = enemy.GetComponent<health>();
         // 获取敌人的动画组件
         Animator enemyAnimator = enemy.GetComponent<Animator>();
-
-
+        enemyAnimator.Play("idle", 1, 0f);
+        Time.timeScale = 0.2f;
+        time = true;
         print(enemy.name);
             enemyHealth.TakeDamage(attackDamage);
-        
+   
 
-          
-            // 进入冷却状态，防止一次攻击多次扣血
-            cooldownTimer = attackCooldown;
+
+        // 进入冷却状态，防止一次攻击多次扣血
+        cooldownTimer = attackCooldown;
         
     }
 
-    // 外部调用：开始攻击（由玩家输入或动画事件触发）
-   /* public void StartAttack()
+    IEnumerator ResetHurtAfterDelay(float delay)
     {
-        isAttacking = true;
-    }*/
-
-    // 外部调用：结束攻击（由动画事件触发，防止攻击判定持续生效）
+        yield return new WaitForSeconds(delay); // 等待指定时间
+      
+    }
     public void EndAttack()
     {
         isAttacking = false;

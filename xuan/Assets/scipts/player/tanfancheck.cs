@@ -8,6 +8,7 @@ public class tanfancheck : MonoBehaviour
     public string nowtan;
     public string nowattack;
     public PlayerHealth health;
+    public ThirdPersonCamera ThirdPersonCamera;
     // Start is called before the first frame update
     void Start()
     {
@@ -20,7 +21,8 @@ public class tanfancheck : MonoBehaviour
         if (nowtan == nowattack)
         {
             health.tanfan = true;
-
+            ThirdPersonCamera.gedang = nowtan;
+            
         }
         else { health.tanfan = false; }
     }

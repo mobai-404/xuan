@@ -46,7 +46,13 @@ public class ThirdPersonCamera : MonoBehaviour
     public float distance1 = 5f;
 
     private Vector3 _worldOffset;
-
+    public string gedang;
+    public bool tanfan;
+    public bool jia;
+    public bool jian;
+    public int speed1;
+    public int speed2;
+    float a;
     void Start()
     {
         // 如果未指定目标，则默认跟随自身
@@ -71,8 +77,90 @@ public class ThirdPersonCamera : MonoBehaviour
         {
             t1 = !t1;
         }
-    }
+        if (tanfan) // 简化tanfan == true
+        {
+            jia=true;
+            tanfan = false;
+           a = Time.time;
+        }
+            if (jia)
+            {
+                speed1 = 500;
+                speed2 = 10000;
+                // 方向判断简化为switch
+                switch (gedang)
+                {
+                    case "up": cmove(1f, 0f); break;
+                    case "down": cmove(-1f, 0f); break;
+                    case "left": cmove(0f, 1f); break;
+                    case "right": cmove(0f, -1f); break;
+                }
+            int i = 60;
+                if (lockHorizontalOffset >= i || lockHorizontalOffset <= -i || height1 >= 1.5 || height1 <= 0)
+                {
+                jia = false;
+                if (lockHorizontalOffset >= i)
+                {
+                    lockHorizontalOffset = i;
+                }
+                if (lockHorizontalOffset <= -i)
+                {
+                    lockHorizontalOffset = -i;
+                }
+                if (height1 >= 1.5)
+                {
+                    height1 = 1.5f;
+                }
+                if (height1 <= 0)
+                {
+                    height1 = 0;
+                }
+            }
+            }
+        if (Time.time - a >= 0.5 && Time.time - a <= 1)
+        {
+            lockHorizontalOffset = 0f; height1 = 1f;
 
+
+        }
+
+        /* if (jian)
+         {
+             speed1 = 5;
+             speed2 = 2;
+             switch (gedang)
+             {
+                 case "up": cmove(-1f, 0f); break;
+                 case "down": cmove(1f, 0f); break;
+                 case "left": cmove(0f, -1f); break;
+                 case "right": cmove(0f, 1f); break;
+             }
+             // 修复1：&&替代||，都达标才复位
+             if ((lockHorizontalOffset >= -0.1 || lockHorizontalOffset <= 0.1) && (height1 >= 0.9 || height1 <= 1.1))
+             {
+                 lockHorizontalOffset = 0f; height1 = 1f;
+             }
+             // 修复2：范围判断替代==
+             if (Mathf.Abs(lockHorizontalOffset) <= 0.01f && Mathf.Abs(height1 - 1f) <= 0.01f)
+             {
+                 jia = true; jian = false; tanfan = false;
+             }
+         }*/
+
+
+
+
+
+
+    }
+    void cmove(float x, float y)
+    {
+        lockHorizontalOffset+=y*speed1*Time.deltaTime;
+
+        height1 += x*speed2*Time.deltaTime;
+
+
+    }
     void LateUpdate()
     {
         if (t1 == true)
@@ -125,4 +213,5 @@ public class ThirdPersonCamera : MonoBehaviour
             transform.LookAt(enemyLookPos);
         }
     }
+
 }

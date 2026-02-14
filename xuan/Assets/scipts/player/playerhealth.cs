@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.AI;
+using UnityEngine.Playables;
 using UnityEngine.UI;
 public class PlayerHealth : MonoBehaviour
 {
@@ -13,9 +15,19 @@ public class PlayerHealth : MonoBehaviour
     public bool tanfan;
     private AudioSource _audioSource;
     public AudioClip[] audioClips;
+    public pmtx pmtx;
+    public ThirdPersonCamera ThirdPersonCamera;
+    public enemypower enemypower;
+    public int tanfanzhi = 10;
+    public float tanfantime;
+    bool time = false;
+    public die die;
+    public PlayableDirector director;
+    public Vector3 targetPosition = new Vector3(-0.006f, 0, -0.258f);
+    public Vector3 targetPosition1 = new Vector3(0f, -0.1f, 0.69f);
     void Start()
     {
-
+       
         _audioSource = GetComponent<AudioSource>();
 
         healthSlider.value = currentHealth;
@@ -25,11 +37,11 @@ public class PlayerHealth : MonoBehaviour
 
     private void OnTriggerEnter(Collider collision)
     {
-        // 只在非无敌且碰到敌人武器时触发
+      
         if (collision.CompareTag("enemyweapon") && !isInvulnerable)
         {
             isInvulnerable = true; // 开启无敌
-            Invoke("CancelInvulnerable", 0.5f); // 0.5秒后取消无敌
+            Invoke("CancelInvulnerable", 0.3f); // 0.5秒后取消无敌
             anim.SetBool("hit1", false);
             anim.SetBool("hit2", false);
             anim.SetBool("hit3", false);
@@ -38,13 +50,20 @@ public class PlayerHealth : MonoBehaviour
             {
                 if (tanfan)
                 {
+                    ThirdPersonCamera.tanfan = true;
+                    pmtx.play();
                     int randomIndex = Random.Range(0, audioClips.Length);
                    
                  _audioSource.PlayOneShot(audioClips[randomIndex], 1);
                     Time.timeScale = 0.2f;
+                    time = true;
                     anim.SetTrigger("afterblock");
                     texiao.SpawnEffect(0, txdian.transform.position);
                     Invoke("ResetHitAnim", 0.5f);
+                    Invoke("ResetHitAnimtx", 0.5f);
+                    enemypower.TakeDamage(tanfanzhi );
+                    tanfanzhi += 10;
+                    tanfantime = Time.time;
                 }
                 else
                 {
@@ -79,19 +98,68 @@ public class PlayerHealth : MonoBehaviour
     }
     private void ResetHitAnim()
     {
-     
+      
         move.enabled = true;
     }
+    private void ResetHitAnimtx()
+    {
+        pmtx.play();
+     
+    }
 
-    // 保留原有的动画层权重逻辑（如果不需要可直接删除）
+   void end()
+    {
+
+
+        GameObject.Find("die").GetComponent<die>().StartDeadProcess();
+    }
     void Update()
     {
-        var state = anim.GetCurrentAnimatorStateInfo(1);
-        anim.SetLayerWeight(1, state.IsName("NOMAL") ? 0 : 1);
-        if (Time.timeScale < 1f)
-        {
-            Time.timeScale += 1f*Time.deltaTime;
+        if (Input.GetKeyDown(KeyCode.T)) {
+          
 
         }
+
+
+
+        healthSlider.value = currentHealth;
+        var state = anim.GetCurrentAnimatorStateInfo(1);
+        anim.SetLayerWeight(1, state.IsName("NOMAL") ? 0 : 1);
+        if (time) { 
+            if (Time.timeScale < 1f)
+            {
+                Time.timeScale += 1f * Time.deltaTime;
+
+            }
     }
+        if (Time.timeScale >= 1f)
+        {
+            time = false;
+        }
+            if (Time.time-tanfantime >= 3)
+        {
+
+            tanfanzhi = 10;
+        }
+        if (currentHealth <= 0) {
+          /*  GameObject.Find("TPOSE").SetActive(false);
+            GameObject.Find("saki22").SetActive(false);
+
+            GameObject.Find("Main Camera").GetComponent<ThirdPersonCamera>().enabled = false;
+            GameObject.Find("Main Camera").GetComponent<suo>().enabled = false;
+            GameObject.Find("Main Camera").GetComponent<Animator>().enabled = true;
+
+            director.Stop();
+            director.time = 0;
+            director.Evaluate();//同步初始帧
+            director.Play();
+
+            */
+           
+            currentHealth = 10;
+
+        }
+
+    }
+
 }

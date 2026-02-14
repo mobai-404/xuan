@@ -41,9 +41,9 @@ ModelImporter:
       takeName: mixamo.com
       internalID: -203655887218126122
       firstFrame: 0
-      lastFrame: 149
+      lastFrame: 91
       wrapMode: 0
-      orientationOffsetY: -56.85
+      orientationOffsetY: -58.5
       level: -0.62
       cycleOffset: 0
       loop: 0
@@ -61,14 +61,57 @@ ModelImporter:
       bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
       curves: []
       events:
-      - time: 0.3530624
+      - time: 0.5913997
         functionName: weapons
         data: 
         objectReferenceParameter: {instanceID: 0}
         floatParameter: 0
         intParameter: 0
         messageOptions: 0
-      - time: 0.45457295
+      - time: 0.6467208
+        functionName: weapons
+        data: 
+        objectReferenceParameter: {instanceID: 0}
+        floatParameter: 0
+        intParameter: 0
+        messageOptions: 0
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: rightcombo
+      takeName: mixamo.com
+      internalID: 4061839508520268033
+      firstFrame: 24
+      lastFrame: 75
+      wrapMode: 0
+      orientationOffsetY: -144.9
+      level: -0.62
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events:
+      - time: 0.56535804
+        functionName: weapons
+        data: 
+        objectReferenceParameter: {instanceID: 0}
+        floatParameter: 0
+        intParameter: 0
+        messageOptions: 0
+      - time: 0.68482643
         functionName: weapons
         data: 
         objectReferenceParameter: {instanceID: 0}

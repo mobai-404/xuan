@@ -56,7 +56,7 @@ public class tanfan : MonoBehaviour
         if (Input.GetMouseButton(1))
         {
             animator.SetLayerWeight(2, 1);
-            move.moveSpeed = 0.5f;
+            move.moveSpeed = 0.2f;
             if (Input.GetKey(KeyCode.W))
             {
                 tanfancheck.nowtan = "up";

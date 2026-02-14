@@ -9,10 +9,14 @@ public class aiattack : ActionNode
     // 新增：记录开始计时的时间
     private float startTime;
     // 新增：定义等待时间（1秒）
-    private  float waitTime = 1f;
+    private  float waitTime = 0.1f;
     public bool[] attack;
     public tanfancheck tanfancheck;
     int num;
+    public bool attackpart1;
+    public bool attackpart2;
+    public bool attackpart3;
+    public bool rightcombo;
     protected override void OnStart()
     {
         
@@ -33,14 +37,14 @@ public class aiattack : ActionNode
             tanfancheck.nowattack = "left";
             //animator.SetTrigger("attackleft");
             animator.Play("attackleft", 1, 0f);
-            waitTime = GetSpecifiedAnimationClipLength("attackleft");
+            waitTime = GetSpecifiedAnimationClipLength("attackleft") - 0.6f;
         }
         if (attack[2] == true)
         {
             tanfancheck.nowattack = "up";
             //animator.SetTrigger("attackup");
             animator.Play("attackup", 1, 0f);
-            waitTime = GetSpecifiedAnimationClipLength("attackup");
+            waitTime = GetSpecifiedAnimationClipLength("attackup")-0.7f;
         }
         if (attack[3] == true)
         {
@@ -55,6 +59,41 @@ public class aiattack : ActionNode
            // animator.SetTrigger("attackright");
             animator.Play("attackright", 1, 0f);
             waitTime = GetSpecifiedAnimationClipLength("attackright");
+        }
+        if (attack[5] == true)
+        {
+            tanfancheck.nowattack = "down";
+            // animator.SetTrigger("attackright");
+            animator.Play("attackdownfoot", 1, 0f);
+            waitTime = GetSpecifiedAnimationClipLength("attackdownfoot") - 0.2f;
+        }
+        if (attackpart1 == true)
+        {
+            tanfancheck.nowattack = "left";
+            // animator.SetTrigger("attackright");
+            animator.Play("attackpart1", 1, 0f);
+            waitTime = GetSpecifiedAnimationClipLength("attackpart1");
+        }
+        if (attackpart2 == true)
+        {
+            tanfancheck.nowattack = "right";
+            // animator.SetTrigger("attackright");
+            animator.Play("attackpart2", 1, 0f);
+            waitTime = GetSpecifiedAnimationClipLength("attackpart2");
+        }
+        if (attackpart3 == true)
+        {
+            tanfancheck.nowattack = "up";
+            // animator.SetTrigger("attackright");
+            animator.Play("attackpart3", 1, 0f);
+            waitTime = GetSpecifiedAnimationClipLength("attackpart3");
+        }
+        if (rightcombo == true)
+        {
+            tanfancheck.nowattack = "right";
+            // animator.SetTrigger("attackright");
+            animator.Play("rightcombo", 1, 0f);
+            waitTime = GetSpecifiedAnimationClipLength("rightcombo")-0.2f;
         }
         // 记录当前时间，作为计时起点
         startTime = Time.time;
