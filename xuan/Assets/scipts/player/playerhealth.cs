@@ -18,16 +18,20 @@ public class PlayerHealth : MonoBehaviour
     public pmtx pmtx;
     public ThirdPersonCamera ThirdPersonCamera;
     public enemypower enemypower;
-    public int tanfanzhi = 10;
+    public int tanfanzhi = 1;
     public float tanfantime;
     bool time = false;
     public die die;
     public PlayableDirector director;
     public Vector3 targetPosition = new Vector3(-0.006f, 0, -0.258f);
     public Vector3 targetPosition1 = new Vector3(0f, -0.1f, 0.69f);
+    public GameObject a4;
+  public  GameObject A1;
+   public GameObject A2;
+      public  GameObject A3;
     void Start()
     {
-       
+
         _audioSource = GetComponent<AudioSource>();
 
         healthSlider.value = currentHealth;
@@ -51,7 +55,7 @@ public class PlayerHealth : MonoBehaviour
                 if (tanfan)
                 {
                     ThirdPersonCamera.tanfan = true;
-                    pmtx.play();
+                  
                     int randomIndex = Random.Range(0, audioClips.Length);
                    
                  _audioSource.PlayOneShot(audioClips[randomIndex], 1);
@@ -59,10 +63,11 @@ public class PlayerHealth : MonoBehaviour
                     time = true;
                     anim.SetTrigger("afterblock");
                     texiao.SpawnEffect(0, txdian.transform.position);
+                    texiao.SpawnEffect(2, txdian.transform.position);
                     Invoke("ResetHitAnim", 0.5f);
                     Invoke("ResetHitAnimtx", 0.5f);
                     enemypower.TakeDamage(tanfanzhi );
-                    tanfanzhi += 10;
+                    tanfanzhi *= 2;
                     tanfantime = Time.time;
                 }
                 else
@@ -103,7 +108,7 @@ public class PlayerHealth : MonoBehaviour
     }
     private void ResetHitAnimtx()
     {
-        pmtx.play();
+      
      
     }
 
@@ -119,7 +124,10 @@ public class PlayerHealth : MonoBehaviour
           
 
         }
-
+       if(enemypower.currentHealth <= 0)
+        {
+            tanfanzhi = 1;
+        }
 
 
         healthSlider.value = currentHealth;
@@ -142,9 +150,11 @@ public class PlayerHealth : MonoBehaviour
             tanfanzhi = 10;
         }
         if (currentHealth <= 0) {
-          /*  GameObject.Find("TPOSE").SetActive(false);
-            GameObject.Find("saki22").SetActive(false);
-
+            Time.timeScale = 1f;
+            a4.SetActive(false);
+            A1.SetActive(false);
+          A2.SetActive(true);
+           A3.SetActive(true);
             GameObject.Find("Main Camera").GetComponent<ThirdPersonCamera>().enabled = false;
             GameObject.Find("Main Camera").GetComponent<suo>().enabled = false;
             GameObject.Find("Main Camera").GetComponent<Animator>().enabled = true;
@@ -154,7 +164,7 @@ public class PlayerHealth : MonoBehaviour
             director.Evaluate();//Õ¨≤Ω≥ı º÷°
             director.Play();
 
-            */
+          
            
             currentHealth = 10;
 

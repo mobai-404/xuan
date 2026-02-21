@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class end : MonoBehaviour
 {
@@ -8,12 +9,19 @@ public class end : MonoBehaviour
     void Start()
     {
 
-        GameObject.Find("die").GetComponent<die>().StartDeadProcess();
-    
-}
-    // Update is called once per frame
-    void Update()
+
+        Cursor.lockState = CursorLockMode.None;
+        // 显示鼠标光标
+        Cursor.visible = true;
+    }
+    public void SwitchSceneByName()
     {
+        // 核心API：加载指定名称的场景
+        SceneManager.LoadScene("game");
+  
         
+      
     }
 }
+  
+

@@ -11,7 +11,7 @@ public class SwordAttack : MonoBehaviour
     private float cooldownTimer = 0f;
     private bool isAttacking = false;
     bool time = false;
-
+    public texiao texiao;
     void Update()
     {
         // 更新冷却计时器
@@ -57,7 +57,8 @@ public class SwordAttack : MonoBehaviour
         enemyAnimator.Play("idle", 1, 0f);
         Time.timeScale = 0.2f;
         time = true;
-        print(enemy.name);
+         Vector3 ad= enemy.GetComponent<Transform>().position;
+        texiao.SpawnEffect(3,ad );
             enemyHealth.TakeDamage(attackDamage);
    
 

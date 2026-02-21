@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections; // 引入协程命名空间
 using UnityEngine.UI;
+using UnityEngine.Playables;
 public class health : MonoBehaviour
 {
     public float currentHealth = 100;  // 当前血量
@@ -10,12 +11,19 @@ public class health : MonoBehaviour
     public find find;
     public Slider healthSlider;
     public suo suo;
+    public PlayableDirector director;
+   public GameObject saki222;
+    public GameObject TPOSE2;
     private void Start()
     {
         healthSlider.value = currentHealth;
     }
     void Update()
     {
+        if (Input.GetKeyUp(KeyCode.G))
+        {
+            TriggerDeath();
+        }
         healthSlider.value = currentHealth;
         if (a1.GetCurrentAnimatorStateInfo(2).IsName("idle"))
         {
@@ -54,15 +62,31 @@ public class health : MonoBehaviour
     // 触发死亡状态
     void TriggerDeath()
     {
-    
-       a1.enabled = false;
+        Time.timeScale = 1f;
+        a1.enabled = false;
         enemyattack enemyattack = GetComponent<enemyattack>();
         find find = GetComponent<find>();   
         enemyattack.enabled = false;
        
        
         suo.UnlockTarget();
-        Destroy(gameObject,5f);
+        GameObject.Find("TPOSE").SetActive(false);
+        GameObject.Find("saki22").SetActive(false);
+       saki222.SetActive(true);
+       TPOSE2 .SetActive(true);
+        GameObject.Find("Main Camera").GetComponent<ThirdPersonCamera>().enabled = false;
+        GameObject.Find("Main Camera").GetComponent<suo>().enabled = false;
+        GameObject.Find("Main Camera").GetComponent<Animator>().enabled = true;
+
+        director.Stop();
+        director.time = 0;
+        director.Evaluate();//同步初始帧
+        director.Play();
+
+
+
+        currentHealth = 10;
+    
     }
 
     // 外部调用扣血方法

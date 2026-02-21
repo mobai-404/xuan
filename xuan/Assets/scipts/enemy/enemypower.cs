@@ -27,9 +27,10 @@ public class enemypower: MonoBehaviour
         healthSlider.value = currentHealth;
         if (currentHealth <= 0)
         {
+            
             runner.enabled = false;
             a1.SetBool("injured", true);
-            StartCoroutine(ResetHurtAfterDelay(2f));
+            StartCoroutine(ResetHurtAfterDelay(4f));
         }
     } 
     // 外部调用扣血方法
@@ -38,8 +39,10 @@ public class enemypower: MonoBehaviour
         if (!die)  // 已经死亡后不再扣血
         {
 
-
-            playerlan.currentHealth += 30;
+            if (playerlan.currentHealth < 100)
+            {
+                playerlan.currentHealth += 10;
+            }
 
             currentHealth -= damage;
             a1.SetLayerWeight(3, 1);

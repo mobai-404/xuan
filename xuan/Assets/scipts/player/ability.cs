@@ -34,7 +34,7 @@ public class ability : MonoBehaviour
             if (playerlan.currentHealth >= 30)
             {
                 animator.SetTrigger("ab1");
-                texiao.SpawnEffect(1, a);
+                GameObject.Find("TPOSE").GetComponent<SwordAttack>().attackDamage = 50;
                 playerlan.currentHealth -= 30;
             }
             

@@ -119,6 +119,7 @@ public class move : MonoBehaviour
             if (Input.GetMouseButtonDown(0))
             {
                 OnClick();
+                GameObject.Find("TPOSE").GetComponent<SwordAttack>().attackDamage = 20;
             }
         }
 
